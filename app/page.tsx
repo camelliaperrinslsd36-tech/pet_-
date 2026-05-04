@@ -15,7 +15,7 @@ const services = [
     icon: "护",
     title: "皮毛护理",
     description: "针对换毛、打结、干燥和敏感皮肤，搭配护理浴液与深层梳理。",
-    price: "¥128",
+    price: "¥260",
   },
 ];
 
