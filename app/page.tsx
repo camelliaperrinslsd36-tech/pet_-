@@ -3,7 +3,7 @@ const services = [
     icon: "浴",
     title: "基础洗护",
     description: "温和清洁、耳眼护理、指甲修剪、足底毛清理、吹干梳顺。",
-    price: "¥88",
+    price: "¥66",
   },
   {
     icon: "剪",
