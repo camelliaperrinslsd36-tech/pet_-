@@ -9,7 +9,7 @@ const services = [
     icon: "剪",
     title: "造型美容",
     description: "泰迪造型、比熊圆头、猫咪局部修剪等，先沟通再下剪。",
-    price: "¥168",
+    price: "¥128",
   },
   {
     icon: "护",
