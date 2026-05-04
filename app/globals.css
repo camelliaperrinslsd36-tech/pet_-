@@ -422,6 +422,12 @@ h1 {
   grid-column: 1 / -1;
 }
 
+.field-hint {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.4;
+}
+
 label {
   color: var(--ink);
   font-size: 14px;

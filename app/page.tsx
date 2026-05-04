@@ -198,6 +198,18 @@ export default function Home() {
                 <input id="date" name="date" type="date" />
               </div>
               <div className="field">
+                <label htmlFor="arrivalTime">期望到店时间</label>
+                <input
+                  id="arrivalTime"
+                  name="arrivalTime"
+                  type="time"
+                  min="10:00"
+                  max="20:00"
+                  step="1800"
+                />
+                <span className="field-hint">可填写具体到店时间，我们会优先按此安排。</span>
+              </div>
+              <div className="field">
                 <label htmlFor="time">偏好时间</label>
                 <select id="time" name="time" defaultValue="10:00 - 12:00">
                   <option>10:00 - 12:00</option>
