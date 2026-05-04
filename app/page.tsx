@@ -168,6 +168,18 @@ export default function Home() {
 
             <form className="booking-form">
               <div className="field">
+                <label htmlFor="arrivalTime">期望到店时间</label>
+                <input
+                  id="arrivalTime"
+                  name="arrivalTime"
+                  type="time"
+                  min="10:00"
+                  max="20:00"
+                  step="1800"
+                />
+                <span className="field-hint">可填写具体到店时间，我们会优先按此安排。</span>
+              </div>
+              <div className="field">
                 <label htmlFor="owner">联系人</label>
                 <input id="owner" name="owner" placeholder="例如：李女士" />
               </div>
@@ -196,18 +208,6 @@ export default function Home() {
               <div className="field">
                 <label htmlFor="date">到店日期</label>
                 <input id="date" name="date" type="date" />
-              </div>
-              <div className="field">
-                <label htmlFor="arrivalTime">期望到店时间</label>
-                <input
-                  id="arrivalTime"
-                  name="arrivalTime"
-                  type="time"
-                  min="10:00"
-                  max="20:00"
-                  step="1800"
-                />
-                <span className="field-hint">可填写具体到店时间，我们会优先按此安排。</span>
               </div>
               <div className="field">
                 <label htmlFor="time">偏好时间</label>
